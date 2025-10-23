@@ -1,0 +1,29 @@
+PS D:\VSCodeProjects\cuda\33task> .\t322.exe
+CUDA devices found: 1
+
+==== Device 0 ====
+Name: NVIDIA GeForce RTX 4070 Ti
+UUID: ffffffb915ffffffa6fffffff1ffffffc100ffffff96ffffffd9ffffffd83f4effffffd0fffffffaffffffbb2effffffe8
+Total global memory: 11.9937 GB
+Total constant memory: 64 KB
+Warp size: 32 threads
+Shared memory per block: 48 KB
+Registers per block: 65536
+Max threads per block: 1024
+Max block dimensions: [1024, 1024, 64]
+Max grid size: [2147483647, 65535, 65535]
+Multiprocessor count: 60
+Max threads per multiprocessor: 1536
+Compute capability: 8.9
+ECC enabled: No
+Unified addressing: Yes
+Managed memory supported: Yes
+PCI Bus ID: 1, Device ID: 0, Domain ID: 0
+Memory bus width: 192 bits
+L2 cache size: 49152 KB
+Concurrent kernels: Yes
+Stream priorities supported: Yes
+Can map host memory: Yes
+Integrated GPU: No
+Async engine count: 1
+========================================
